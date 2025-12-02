@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Professional Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header id="hero">
+        <video autoplay loop muted id="video-background">
+            <source src="Technology Background Video Loop For Website.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+
+        <nav class="navbar">
+            <span class="logo">My Portfolio</span>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="menu-toggle" aria-expanded="false" aria-label="Toggle navigation" id="menu-button">
+                &#9776; </button>
+        </nav>
+
+        <div class="hero-content">
+            <h1>Subham Joshi</h1>
+            <p>Frontend Developer & UI/UX Enthusiast</p>
+        </div>
+    </header>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>A passionate developer dedicated to building beautiful, accessible, and responsive user interfaces.</p>
+        </section>
+
+    <section id="skills">
+        <h2>Skills</h2>
+        <div class="skills-flex">
+            <span>HTML5</span>
+            <span>CSS3 (Flexbox/Grid)</span>
+            <span>JavaScript</span>
+            <span>Responsive Design</span>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>Projects</h2>
+        <div id="projects-grid">
+            <div class="project-card">
+                <h3>Project One</h3>
+                <p>A fully responsive e-commerce landing page.</p>
+            </div>
+            <div class="project-card">
+                <h3>Project Two</h3>
+                <p>A data visualization dashboard built with vanilla JavaScript.</p>
+            </div>
+            <div class="project-card">
+                <h3>Project Three</h3>
+                <p>Personal blog site demonstrating semantic HTML.</p>
+            </div>
+            </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <form id="contact-form-id">
+            <input type="text" id="name" placeholder="Your Name" required>
+            <input type="email" id="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+            <div id="form-message"></div> </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Subham Joshi. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
